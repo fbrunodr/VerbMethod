@@ -1,0 +1,6 @@
+.env
+.venv
+__pycache__
+speech/
+speech.mp3
+phrases.txt
